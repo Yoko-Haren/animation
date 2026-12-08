@@ -1,0 +1,6 @@
+[submodule "free_stick_man_video_skill"]
+	path = free_stick_man_video_skill
+	url = https://github.com/i-amraj/free_stick_man_video_skill.git
+[submodule "stickman-video-director"]
+	path = stickman-video-director
+	url = https://github.com/kaomei/stickman-video-director.git
